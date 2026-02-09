@@ -1,0 +1,17 @@
+p{
+    color: chartreuse !important;
+}
+.test{
+    background-color:green;
+    color: white;
+}
+.test3{
+    font-size: 38px;
+}
+.test4{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a,span,h4,#articles{
+    color: #fff;
+    background-color: blue;
+}
